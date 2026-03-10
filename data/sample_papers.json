@@ -1,0 +1,18 @@
+[
+  {
+    "id": "paper_001",
+    "title": "Genetic Risk in Alzheimer's Disease",
+    "abstract": "APOE4 is strongly associated with Alzheimer's disease risk in late-onset cohorts."
+  },
+  {
+    "id": "paper_002",
+    "title": "Inflammation and Autoimmune Disorders",
+    "abstract": "HLA-B27 is linked to increased susceptibility for ankylosing spondylitis."
+  },
+  {
+    "id": "paper_003",
+    "title": "Oncology Biomarker Study",
+    "abstract": "BRCA1 mutations are associated with elevated breast cancer risk."
+  }
+]
+
